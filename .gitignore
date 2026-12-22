@@ -30,7 +30,7 @@ docker-compose.yml
 binaries
 navidrome-*
 /ndpgen
-AGENTS.md
+# 本 fork 跟踪根 AGENTS.md；上游曾忽略该文件
 .github/prompts
 .github/instructions
 .github/git-commit-instructions.md
@@ -39,7 +39,14 @@ AGENTS.md
 *.wasm
 *.ndp
 openspec/
-.agents
+# 投影技能目录需要入库
+!.agents/
+!.agents/skills/
+!.agents/skills/**
+!.agent/
+!.agent/**
+!.claude/
+!.claude/**
 go.work*
 .worktrees/
 
